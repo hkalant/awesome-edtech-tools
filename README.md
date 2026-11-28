@@ -479,6 +479,9 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Tableaunoir](https://tableaunoir.github.io)
 * [Witeboard](https://witeboard.com/)
 
+
+* [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Open-source whiteboard lesson playback and a structured drawing protocol with model-comparison benchmarks; new lessons require user-provided API keys.
+
 ### Wiki/Knowledge Tracking
 * [Coda](https://coda.io/)
 * [Notion](https://www.notion.so/?r=cd76e1046abe459b8d15aa7f0dbae3f5)
