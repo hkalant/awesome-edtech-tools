@@ -457,6 +457,8 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [WeVideo](https://www.wevideo.com)
 * [Zaption](https://www.zaption.com/)
 
+
+* [ViralForge](https://github.com/fendouai/ViralForge) - Local video structure analysis and editable video project exports for content authors.
 ### Video Hosting
 * [Panopto](https:/www.panopto.com)
 * [VidGrid](https://www.vidgrid.com/)
