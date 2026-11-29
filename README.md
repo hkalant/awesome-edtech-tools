@@ -449,6 +449,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [Fair Spinner Wheel](https://fairspinnerwheel.com/student-picker/)
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
