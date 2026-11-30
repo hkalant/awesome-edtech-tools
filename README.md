@@ -284,6 +284,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Craft](https://craft.do)
 * [Etherpad](https://etherpad.org/)
 * [Evernote](https://www.evernote.com/referral/Registration.action?uid=21458963&sig=3b01fad8ef1fb251925d4a28e5ad8b30)
+* [Gistr](https://gistr.so)
 * [Google Keep](https://keep.google.com/)
 * [Microsoft OneNote](https://www.onenote.com/)
 * [Papier](https://getpapier.com)
