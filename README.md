@@ -411,6 +411,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [FlowReader](https://flowreader.com/)
 
 ### Screen Recording and Screenshots
+* [CamSwitch](https://camswitch.app/use-cases/screen-recorder-with-camera-mac/) (macOS only)
 * [Camtasia](https://www.techsmith.com/download/camtasia/)
 * [Cap.so](https://cap.so/)
 * [Capto](https://www.globaldelight.com/capto/) (macOS only)
