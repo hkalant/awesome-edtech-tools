@@ -205,6 +205,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Ikons](http://ikons.piotrkwiatkowski.co.uk)
 * [Ionicons](https://ionicons.com)
 * [Lucide](https://lucide.dev/)
+* [Lunicons](https://lunicons.app) (paid)
 * [Material Design icons](https://material.io/resources/icons/)
 * [MingCute Icons](https://www.mingcute.com/)
 * [Mono Icons](https://icons.mono.company/)
