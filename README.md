@@ -68,12 +68,14 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Who can use](https://whocanuse.com)
 
 ### Chart Tools
+* [alignmentchart.app](https://alignmentchart.app/)
 * [Beam](https://venngage.com/beam/)
 * [Gantt](https://www.gantt.io)
 * [Gliffy](https://www.gliffy.com/)
 * [Google Charts](https://developers.google.com/chart/)
 * [Lucid Chart](https://www.lucidchart.com/)
 * [OmniGraffle](https://www.omnigroup.com/omnigraffle)
+* [tierlistmaps](https://tierlistmaps.com/)
 
 ### Cloud Storage
 * [Amazon Cloud Drive](https://www.amazon.com/clouddrive/)
