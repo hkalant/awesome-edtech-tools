@@ -107,6 +107,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
+* [EndSchool](https://endschool.today/) - AI text humanizer that shows a real-time detection score so students can verify their writing passes AI detectors.
 * [Visage](https://visage.co/)
 
 ### Content Curation
