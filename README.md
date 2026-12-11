@@ -450,6 +450,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [QTI Preflight](https://zxiikyo.itch.io/qti-preflight) — Local batch checker for missing files in QTI quiz ZIPs; US$9, free sample CSV.
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
