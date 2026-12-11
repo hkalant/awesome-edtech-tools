@@ -299,6 +299,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Microsoft Office](https://office.microsoft.com/)
 * [Microsoft Office Web Apps](https://office.com/)
 * [Notion](https://www.notion.so/?r=cd76e1046abe459b8d15aa7f0dbae3f5)
+* [Open Doc Tools](https://opendoctools.com/)
 * [OpenOffice](https://www.openoffice.org/)
 
 ### Online Collaboration
