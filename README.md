@@ -24,6 +24,7 @@
     * [Infographics Tools](#infographics-tools)
     * [Learning Management Systems](#learning-management-systems)
     * [Massive Open Online Courses](#massive-open-online-courses)
+    * [Music Learning](#music-learning)
     * [Notes](#notes)
     * [Office Tools](#office-tools)
     * [Online Collaboration](#online-collaboration)
@@ -279,6 +280,9 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Udemy](https://www.udemy.com/)
 * [edX](https://www.edx.org/)
 * [WizIQ](https://www.wiziq.com/)
+
+### Music Learning
+* [TransposeAny](https://www.transposeany.com)
 
 ### Notes
 * [Bear](https://bear.app/)
