@@ -180,6 +180,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Skype](https://skype.com/)
 * [Skype Free Conference Calls](https://www.skype.com/en/free-conference-call/) (no account or download needed)
 * [Slack](https://slack.com)
+* [wa2agent](https://wa2agent.link/guides/whatsapp-deadlines-to-google-calendar)
 * [Webex](https://www.webex.com/)
 * [Whereby](https://whereby.com)
 
