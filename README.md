@@ -252,6 +252,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Blackboard](https://www.blackboard.com/)
 * [Canvas LMS](https://www.instructure.com/canvas)
 * [CourseSites](https://www.coursesites.com) (Based on Blackboard)
+* [deeptutor-pro](https://github.com/joey-zhou/deeptutor-pro) (Open-source multi-tenant AI tutoring server with PDF highlighting & voice tutoring)
 * [Edmodo](https://www.edmodo.com)
 * [eFront](https://efrontlearning.net/)
 * [Google Classroom](https://classroom.google.com)
