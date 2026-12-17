@@ -316,6 +316,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [BigFoto](https://www.bigfoto.com/)
 * [Cupcake](https://cupcake.nilssonlee.se/)
 * [Death to the Stock Photo](https://join.deathtothestockphoto.com/)
+* [DesignSttock](https://designsttock.com/)
 * [Dreamtime](https://www.dreamstime.com/free-images_pg1)
 * [Foodies Food](https://foodiesfeed.com/)
 * [Free Digital Photos](http://www.freedigitalphotos.net/)
