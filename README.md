@@ -107,6 +107,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
+* [Qiayan Math Worksheet Generator](https://tools.qiayanai.com/tools/math-worksheet-generator/)
 * [Visage](https://visage.co/)
 
 ### Content Curation
