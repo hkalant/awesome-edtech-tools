@@ -224,6 +224,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Adobe XD](https://www.adobe.com/products/xd.html)
 * [Canva](https://www.canva.com)
 * [Crello](https://crello.com)
+* [DrawMini](https://drawmini.com) - Windows 11 Paint layout in the browser for people without Windows. Free, no account, no AI, drawings stay local.
 * [Fotor](https://www.fotor.com/)
 * [Gravit Designer](https://designer.io)
 * [Klex](https://klex.io)
