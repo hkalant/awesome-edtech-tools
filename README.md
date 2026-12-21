@@ -154,6 +154,8 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Parta](https://parta.io)
 * [Xerte](https://xerte.org.uk/)
 
+
+* [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Open-source tutor skill and self-hosted app for source-grounded chapter paths and quizzes; own-material generation requires API keys.
 ### Electronic Voting
 * [Mentimeter](https://www.mentimeter.com/)
 * [Poll Everywhere](https://www.polleverywhere.com)
