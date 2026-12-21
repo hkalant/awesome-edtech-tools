@@ -141,6 +141,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 ### Educational Networks
 * [Discovery Education](https://www.discoveryeducation.com/)
 * [Scholastic](https://emea.scholastic.com/en)
+* [LearnX](https://learnx.pro) - AI exam prep and quiz generator that turns PDFs, lecture slides, and class notes into exam-style practice quizzes with spaced repetition and a personalized study plan (free to start).
 
 ### E-learning Authoring Tools
 * [Adapt](https://www.adaptlearning.org)
