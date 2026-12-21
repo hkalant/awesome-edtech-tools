@@ -450,6 +450,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [Paper Blueprint / ExamLens](https://mitaliudani.github.io/paper-blueprint/) (open source; offline exam blueprint planning and answer-key auditing)
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
