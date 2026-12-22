@@ -66,6 +66,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Userway](https://userway.org)
 * [WAVE](http://wave.webaim.org)
 * [Who can use](https://whocanuse.com)
+* [Zip Captions](https://zipcaptions.app)
 
 ### Chart Tools
 * [Beam](https://venngage.com/beam/)
