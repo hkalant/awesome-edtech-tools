@@ -108,7 +108,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
 * [Visage](https://visage.co/)
-* * [Cotton](https://www.heycotton.app/for/instructional-designers) *(Chrome Extension)* - AI assistant for instructional designers: gathers evidence with sources, drafts lessons, job aids and self-marking quizzes; nothing is published without you.
+* [Cotton](https://www.heycotton.app/for/instructional-designers) *(Chrome Extension)* - AI assistant for instructional designers: gathers evidence with sources, drafts lessons, job aids and self-marking quizzes; nothing is published without you.
 
 ### Content Curation
 * [Gibbon](https://gibbon.co/)
