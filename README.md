@@ -450,6 +450,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [JLPT Read](https://jlptread.com/words/furigana)
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
