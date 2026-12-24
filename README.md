@@ -490,6 +490,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [SlimWiki](https://slimwiki.com/)
 * [Tettra](https://tettra.com/)
 * [TiddlyWiki](https://tiddlywiki.com/)
+* [Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas) *(Open-source CC BY 4.0 illustrated academic English vocabulary & FSRS-6 spaced repetition — free [web explorer](https://0xlei.tech/words/) & offline [iOS app](https://apps.apple.com/app/id6827459612))*
 
 ## What to do next
 
