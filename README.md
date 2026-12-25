@@ -189,6 +189,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Blush Illustrations](https://blush.design/)
 * [Bootstrap icons](https://icons.getbootstrap.com)
 * [Boxicons](https://boxicons.com)
+* [Craftwork Icons](https://icons.craftwork.design)
 * [Dripicons](https://designerfuel.tumblr.com/post/141385060889/dripicons-v2-free-iconset-available-formats)
 * [Feather icons](https://feathericons.com)
 * [Font Awesome](https://fontawesome.com/)
