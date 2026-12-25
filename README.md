@@ -108,6 +108,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
 * [Visage](https://visage.co/)
+* [Certificate Maker & Awards](https://z-ax.com/certificatemaker/) - Android app for teachers to create and print or share PDF certificates and awards for students (free with optional upgrade).
 
 ### Content Curation
 * [Gibbon](https://gibbon.co/)
