@@ -451,6 +451,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [ThumbsPDF](https://thumbspdf.com)
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
