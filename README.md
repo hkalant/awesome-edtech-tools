@@ -448,6 +448,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Tagboard](https://tagboard.com/)
 
 ### Utilities
+* [GradeCalculator.top](https://gradecalculator.top/)
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
