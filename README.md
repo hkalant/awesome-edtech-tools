@@ -483,6 +483,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 
 ### Wiki/Knowledge Tracking
 * [Coda](https://coda.io/)
+* [Heuristica](https://www.heuristi.ca)
 * [Notion](https://www.notion.so/?r=cd76e1046abe459b8d15aa7f0dbae3f5)
 * [Obsidian](https://obsidian.md/)
 * [PBWorks](https://www.pbworks.com/education.html)
