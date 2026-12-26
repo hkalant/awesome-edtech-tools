@@ -108,6 +108,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
 * [Visage](https://visage.co/)
+* [SkillXM](https://skillxm.cn/) - Primary-school teaching tools for teachers and parents (Chinese, freemium).
 
 ### Content Curation
 * [Gibbon](https://gibbon.co/)
