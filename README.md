@@ -458,6 +458,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [VideoScribe](https://www.videoscribe.co)
 * [WeVideo](https://www.wevideo.com)
 * [Zaption](https://www.zaption.com/)
+* [NeuLume OCR](https://ocr.neulume.ai/en/): extracts hardcoded subtitles from lecture videos to SRT/WebVTT with timestamp text search, and batch-OCRs up to 1,000 lecture screenshots or images (JSONL/XLSX export)
 
 ### Video Hosting
 * [Panopto](https:/www.panopto.com)
