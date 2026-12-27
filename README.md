@@ -35,7 +35,8 @@
     * [Remote Collaboration](#remote-collaboration)
     * [RSS Tools](#rss-tools)
     * [Screen Recording and Screenshots](#screen-recording-and-screenshots)
-    * [Social Links](#social-links)
+    * [Science](#science)
+  * [Social Links](#social-links)
     * [Social Networking](#social-networking)
     * [Utilities](#utilities)
     * [Video Authoring/Editing](#video-authoringediting)
@@ -435,6 +436,10 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Techsmith Capture](https://apps.apple.com/us/app/techsmith-capture/id1266321056) (iOS only)
 * [Vento](https://vento.so/)
 * [Xnapper](https://xnapper.com/) (macOS only)
+
+### Science
+
+- [Scivra](https://scivra.com) - 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 
 ### Social Links
 * [Biolink](https://bio.link/)
