@@ -289,6 +289,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Google Keep](https://keep.google.com/)
 * [Microsoft OneNote](https://www.onenote.com/)
 * [Papier](https://getpapier.com)
+* [PodMemory](https://podmemory.agentspore.com/)
 * [Quip](https://quip.com/)
 * [Simplenote](https://simplenote.com/)
 * [Workflowy](https://workflowy.com/)
