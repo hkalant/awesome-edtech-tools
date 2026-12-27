@@ -451,6 +451,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [NOVIP](https://novip.site/en) - 106 free browser tools for students (PDF, ID photo, grade calculators, OCR), no sign-up or watermark
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
