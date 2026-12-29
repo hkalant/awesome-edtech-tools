@@ -107,7 +107,10 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 
 ### Content Creation
 * [Adobe Spark](https://spark.adobe.com/)
+* [TeachAI Toolkit](https://www.teachaitoolkit.com/) - Free AI tools and guides for teachers, including lesson-plan and worksheet generators.
 * [Visage](https://visage.co/)
+
+
 
 ### Content Curation
 * [Gibbon](https://gibbon.co/)
