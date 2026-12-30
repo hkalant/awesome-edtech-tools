@@ -152,6 +152,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [H5P](https://h5p.org)
 * [Lectora](https://trivantis.com/products/inspire-e-learning-software/)
 * [Parta](https://parta.io)
+* [PLAY ON 3D](https://henry88587113-tech.github.io/playon-3d/)
 * [Xerte](https://xerte.org.uk/)
 
 ### Electronic Voting
