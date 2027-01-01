@@ -451,6 +451,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [Class Check - Workshop roster and payment checker (Korean)](https://redbridgedev.ai.kr/class-check/)
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
