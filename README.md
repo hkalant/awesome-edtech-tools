@@ -451,6 +451,7 @@ If you are familiar with [Github](https://github.com/hkalant/EducationalToolsRes
 * [Place it](https://placeit.net/)
 * [Linkpack](https://linkpack.io)
 * [Quotes Cover](https://quotescover.com)
+* [TOOLBOX 365](https://toolbox365.pages.dev/) - Free browser tools for the classroom, including flashcards, a classroom timer, a student picker and a citation generator; no sign-up required and files stay local.
 
 ### Video Authoring/Editing
 * [Magisto](https://www.magisto.com/)
